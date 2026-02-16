@@ -1,10 +1,12 @@
 # Calculadora de Índice de Masa Corporal (IMC)
 
-Proyecto básico en Python que calcula el IMC y clasifica:
-
-- Bajo peso
+Este es un programa en Python que calcula el IMC y determina si el usuario tiene:
 - Peso normal
 - Sobrepeso
 - Obesidad
 
-# Hecho por Miguela Ortiz(Brande code)
+Tecnologías usadas:
+- Python
+
+Autora:
+Miguela
